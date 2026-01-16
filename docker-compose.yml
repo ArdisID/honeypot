@@ -1,0 +1,11 @@
+version: "3.8"
+
+services:
+  honeypot:
+    build: .
+    container_name: honeypot-web
+    ports:
+      - "8080:8080"
+    volumes:
+      - ./logs:/app/logs
+    restart: always
